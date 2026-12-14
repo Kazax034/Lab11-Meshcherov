@@ -89,3 +89,45 @@ for (int i = 2; i < number; i++)
 Console.WriteLine(isPrime ? "Число простое" : "Число не простое");
 
 
+string word = "level";
+
+bool isPalindrome = true;
+
+for (int i = 0; i < word.Length / 2; i++)
+{
+    if (word[i] != word[word.Length - 1 - i])
+    {
+        isPalindrome = false;
+        break;
+    }
+}
+
+if (isPalindrome)
+{
+    Console.WriteLine("Слово является палиндромом");
+}
+else
+{
+    Console.WriteLine("Слово не является палиндромом");
+}
+
+
+int N = 50;
+
+long first = 1;
+long second = 1;
+
+for (;;)
+{
+    if (first > N)
+    {
+        Console.WriteLine($"Первое число больше {N}: {first}");
+        break;
+    }
+
+    long next = first + second;
+
+    first = second;
+    second = next;
+}
+
